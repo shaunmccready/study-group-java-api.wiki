@@ -1,0 +1,42 @@
+## Example Payloads
+
+### GroupDTO
+>     {
+>     "id": 1,
+>     "name": "Example Group",
+>     "ownerId": "google-oauth2|123456789",
+>     "created": "2019-03-28T00:27:54.837+0000",
+>     "modified": "2019-03-28T00:27:54.837+0000"
+>     }
+
+### UserDTO   
+
+>     {
+>     "id": "google-oauth2|1123456789",
+>     "email": "example@gmail.com",
+>     "emailVerified": true,
+>     "name": "Shaun McCready",
+>     "givenName": "Shaun",
+>     "familyName": "McCready",
+>     "picture": "https://pic.googleusercontent.com/photo.jpg",
+>     "created": "2019-03-06T21:53:23.766+0000",
+>     "modified": "2019-03-15T20:19:59.765+0000"
+>     }
+
+
+
+## End-point descriptions
+
+*  **POST** 	_/user_ `Returns a UserDTO`	- create user from access token (if not already created)  
+*  **GET** 	_/user/{id}_ `Returns a UserDTO`	- get a single user's info.
+*  **PUT** 	_/user/{id}_	`Returns a UserDTO`		- Update certain fields of a user's info.
+*  **GET** 	_/user/{id}/group_ `Returns a List<GroupDTO>`	- get all groups that the user belongs to
+
+*  **POST** 	_/group_	`Returns a GroupDTO`			- create a new group and add the person associated with the access token as owner/admin
+*  **GET** 	_/group/{id}_ `Returns a GroupDTO`- get a single group's info
+*  **POST** 	_/group/{id}/join_ `Returns a GroupDTO`	- User associated with the access token requests to join group with that id
+*  **POST** 	_/group/{id}/leave_ `Returns a GroupDTO` - User associated with the access token leaves group with that id  		
+*  **POST** 	_/group/{id}/delete_ `Returns a GroupDTO` - Delete the group with that id, only if you are the admin/owner of the group
+
+
+
