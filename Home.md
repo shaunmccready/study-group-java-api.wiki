@@ -39,6 +39,7 @@
 *  **POST** 	_/group/{id}/join_ `Returns a GroupDTO`	- User associated with the access token requests to join group with that id
 *  **POST** 	_/group/{id}/leave_ `Returns a GroupDTO` - User associated with the access token leaves group with that id  		
 *  **POST** 	_/group/{id}/delete_ `Returns a GroupDTO` - Delete the group with that id, only if you are the admin/owner of the group
+*  **POST** 	_/group/{id}/changeOwner/{id}_ `Returns a GroupDTO` - Change ownership of group to the one specified by ID. ADMIN only
 
 
 
