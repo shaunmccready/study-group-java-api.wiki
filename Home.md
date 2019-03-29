@@ -1,27 +1,29 @@
 ## Example Payloads
 
 ### GroupDTO
->     {
->     "id": 1,
->     "name": "Example Group",
->     "ownerId": "google-oauth2|123456789",
->     "created": "2019-03-28T00:27:54.837+0000",
->     "modified": "2019-03-28T00:27:54.837+0000"
->     }
-
+```js
+{
+  "id": 
+  "name": "Example Group",
+  "ownerId": "google-oauth2|123456789",
+  "created": "2019-03-28T00:27:54.837+"
+  "modified": "2019-03-28T00:27:54.837+"
+}
+```
 ### UserDTO   
-
->     {
->     "id": "google-oauth2|1123456789",
->     "email": "example@gmail.com",
->     "emailVerified": true,
->     "name": "Shaun McCready",
->     "givenName": "Shaun",
->     "familyName": "McCready",
->     "picture": "https://pic.googleusercontent.com/photo.jpg",
->     "created": "2019-03-06T21:53:23.766+0000",
->     "modified": "2019-03-15T20:19:59.765+0000"
->     }
+```js
+{
+  "id": "google-oauth2|1123456789",
+  "email": "example@gmail.com",
+  "emailVerified": true,
+  "name": "Shaun McCready",
+  "givenName": "Shaun",
+  "familyName": "McCready",
+  "picture": "https://pic.googleusercontent.com/photo.jpg",
+  "created": "2019-03-06T21:53:23.766+0000",
+  "modified": "2019-03-15T20:19:59.765+"
+}
+```
 
 
 
