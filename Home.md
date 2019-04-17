@@ -1,3 +1,21 @@
+# *DISCLAIMER*
+This project was created simply as a side project in order to try out new technologies, architectures and just playing around with code.
+
+Some of the design might seem odd or incorrect with respect to architecture, however that was the intention. 
+***
+## Description of this project
+An app that helps students form study groups and organize meeting times for those groups. 
+* A student can belong to one or more groups and groups can have an unlimited number of meetings.
+* Members can freely join or leave groups.
+* Members of the group must indicate whether they will be attending the meeting or not.
+* Meetings can be created by any member of the group.
+* Groups can only be terminated by the owner of the group.
+* Group owners can relinquish group ownership to any other member
+
+Architecture to follow...
+
+
+***
 ## Example Payloads
 
 ### GroupDTO
@@ -40,6 +58,3 @@
 *  **POST** 	_/group/{id}/leave_ `Returns a GroupDTO` - User associated with the access token leaves group with that id  		
 *  **POST** 	_/group/{id}/delete_ `Returns a GroupDTO` - Delete the group with that id, only if you are the admin/owner of the group
 *  **POST** 	_/group/{id}/changeOwner/{id}_ `Returns a GroupDTO` - Change ownership of group to the one specified by ID. ADMIN only
-
-
-
