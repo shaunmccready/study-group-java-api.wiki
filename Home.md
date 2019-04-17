@@ -11,8 +11,10 @@ An app that helps students form study groups and organize meeting times for thos
 * Meetings can be created by any member of the group.
 * Groups can only be terminated by the owner of the group.
 * Group owners can relinquish group ownership to any other member
+***
+### This is the current architecture of the app and will be updated as features are added
 
-![Architecture](https://i.imgur.com/CwbuiF2.png)
+![Architecture](https://imgur.com/H2Ft9A1.png)
 
 
 ***
