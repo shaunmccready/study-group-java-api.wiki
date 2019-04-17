@@ -18,16 +18,6 @@ Architecture to follow...
 ***
 ## Example Payloads
 
-### GroupDTO
-```js
-{
-  "id": 
-  "name": "Example Group",
-  "ownerId": "google-oauth2|123456789",
-  "created": "2019-03-28T00:27:54.837+"
-  "modified": "2019-03-28T00:27:54.837+"
-}
-```
 ### UserDTO   
 ```js
 {
@@ -42,7 +32,16 @@ Architecture to follow...
   "modified": "2019-03-15T20:19:59.765+"
 }
 ```
-
+### GroupDTO
+```js
+{
+  "id": 
+  "name": "Example Group",
+  "ownerId": "google-oauth2|123456789",
+  "created": "2019-03-28T00:27:54.837+"
+  "modified": "2019-03-28T00:27:54.837+"
+}
+```
 
 
 ## End-point descriptions
