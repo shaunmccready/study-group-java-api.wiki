@@ -12,7 +12,7 @@ An app that helps students form study groups and organize meeting times for thos
 * Groups can only be terminated by the owner of the group.
 * Group owners can relinquish group ownership to any other member
 
-![](https://imgur.com/a/DJW922X)
+![architecture](https://imgur.com/a/DJW922X)
 
 
 ***
